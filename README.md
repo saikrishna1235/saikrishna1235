@@ -100,8 +100,6 @@
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=saikrishna1235&show_icons=true&theme=tokyonight&hide_border=true)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=saikrishna1235&layout=compact&theme=tokyonight&hide_border=true)
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/sai_krishna_39?theme=dark&font=Inter&ext=activity)](https://leetcode.com/u/sai_krishna_39/)
-
 </div>
 
 ---
