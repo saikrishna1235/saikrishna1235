@@ -6,7 +6,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-saikrishnasruportfolio-2563EB?style=for-the-badge&logo=netlify&logoColor=white)](https://saikrishnasruportfolio.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Saikrishna%20Koyyada-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saikrishna-koyyada-422923365/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-sai__krishna__39-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/sai_krishna_39/)
+
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saikrishnakoyyada20669@gmail.com)
 
 </div>
